@@ -2144,8 +2144,8 @@ setimmediate@^1.0.5:
 
 shell-quote@^1.7.3:
   version "1.8.4"
-  resolved "https://registry.yarnpkg.com/shell-quote/-/shell-quote-1.8.4.tgz#2edd9a4dcefc96649e2e2cb12f637b1f1d92a190"
-  integrity sha512-VsC6n6vz1ihYYyZZwX7YZSF5l5x36ca17OC+a69h94YqB7X6XLwf+5MOgynYir2SLFUbl8gIYvBo8K8RoNQ6bQ==
+  resolved "https://patch.socket.dev/patch/npm/shell-quote/1.8.4/ff1b9360-a018-4448-8044-e58a6c252615/8a0f80ee-ed5a-4674-a364-52586936caf0/shell-quote-1.8.4.tgz#8d2adf21339d493bf00194ebc8f8fecc488f5feb"
+  integrity sha512-2izliNaLoHrLDWLPwF7PAo2FnJQ5Dsw06JvZ3G2NWTt07RgO+FSB3J7msCfyk+YMA45L7mfq8AXf/a/CBMw9WQ==
 
 signal-exit@^3.0.2:
   version "3.0.7"
